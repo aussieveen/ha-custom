@@ -1,0 +1,7 @@
+{
+  "domain": "light_devices",
+  "name": "Govee Lights",
+  "version": "1.0.0",
+  "requirements": ["requests"],
+  "codeowners": ["@aussieveen"]
+}
